@@ -1,83 +1,35 @@
-### Hi there 👋
+# Hi, I'm Waseem Abbas
 
-I am waseem and I've a senior Full Stack Developer As a seasoned 𝐖𝐞𝐛 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 𝐰𝐢𝐭𝐡 𝟏𝟎+ 𝐲𝐞𝐚𝐫𝐬 𝐨𝐟 𝐞𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞, I have;
+Founder & creator of **[TheGitAI Coding Agent](https://thegit.ai)** - a next-gen multimodal AI coding agent across CLI, desktop app with built-in IDE (Linux, macOS, Windows), and signed-in Chrome browser.
 
-✔️ Created multiple Web Apps for several diverse clients to ensure user-friendliness, scalability, and intuitive design.
+It understands complex codebases, ships multi-file features, and verifies real changes from one unified workspace powered by the latest frontier models from leading AI labs - with zero plugin wiring.
 
-✔️ Completed several projects, achieving a perfect  ⭐⭐⭐⭐⭐  5-star rating due to excellent service and needs fulfilment.
+### What Makes [TheGitAI](https://thegit.ai) Different
 
-✔️ Delivered projects with a  𝟏𝟎𝟎% 𝐬𝐮𝐜𝐜𝐞𝐬𝐬 𝐫𝐚𝐭𝐞 🚀 by identifying client needs to develop tailored solutions.
+- **Direct OS-level computer control across Linux (Wayland and X11), macOS, and Windows** - native vision-based control that turns on in under 5 seconds directly on your own machine so your work stays preserved.
+- **Optional headless background screen on Linux and macOS** - give the agent its own isolated screen while you keep coding or browsing on yours, with instant pause and takeover anytime.
+- **Model-agnostic coding and computer control** - not locked to one AI lab; run the latest frontier models from leading AI labs plus Auto, and switch mid-session without losing context.
+- **Signed-in Chrome control via extension** - lets the agent inspect, click, and verify web apps inside your real authenticated browser.
+- **CLI + desktop app with built-in IDE (Linux, macOS, Windows)** - one account across terminal and desktop, alongside Neovim, JetBrains, VS Code, or any editor.
+- **Built-in developer workflow** - undo and checkpoint restore, automatic local memory across sessions, MCP servers, agent skills, background jobs, and native voice dictation across CLI and desktop.
+- **Zero server storage of code, prompts, or sessions** - your code, memory, and history stay on your machine.
 
+### Try [TheGitAI Coding Agent](https://thegit.ai)
 
-### AREA OF EXPERTISE
+```bash
+npm i -g @thegitai/cli
+```
 
-Full Stack Web Development | Frontend Development | Backend Development | Web Design | Databases Management | QA Testing | DevOps | Agile Software Management | Product Architecture | Team/Role Management | System Design | Blockchain Development | Data Science | Machine Learning
+- [TheGitAI Coding Agent](https://thegit.ai) - Free, Plus, and Pro plans ([Pricing](https://thegit.ai/pricing) | [Models](https://thegit.ai/models))
+- [Download Desktop App & CLI](https://thegit.ai/download) - Linux, macOS, and Windows
+- [TheGitAI CLI on GitHub](https://github.com/thegitai/thegitai-cli) | [Docs](https://thegit.ai/docs) | [Computer Control Docs](https://thegit.ai/docs/computer-control/overview) | [YouTube Demos](https://www.youtube.com/@thegitai)
 
+### Background
 
+Previously Lead Front-End Engineer at Upwork (leading 15-20 engineers on web systems serving 17-20M users), with earlier senior engineering roles at Poshmark, Toptal, and Depop.
 
-### Skills and Experience
+### Connect
 
-🚀 JavaScript: 10 years
-
-🚀 Node.js / PHP: 9 years,
-
-🚀 Python: 5 years,
-
-🚀 Clojurescript / VueJS / React.js / Angular / Ember.js: 6 years,
-
-🚀 DevOps: 7 years
-
-🚀 Blockchain, Ethereum, Hyperledger, IPFS: 5 years
-
-🚀 HTML5 & CSS3 : 10 years
-
-🚀 WordPress, Joomla, Drupal : 7 years
-
-🚀 MongoDB / MySQL: 7 years
-
-🚀 Machine Learning / Data Science: 5 years
-
-
-### Professional Experience
-
-
-**LEAD FRONT-END ENGINEER | Upwork (Full-time Employee) | 2020 – 2023**
-
-* Led a team of 15 to 20 developers to improve Speed and Performance across all projects in PHP and JavaScript that were being used by 
-17-20 million users. 
-* Created Jenkins Pipelines and merge checks on Pull Request to catch errors earlier and brainstormed ideas, debugged problems, and reviewed code to generate scalable application programming interfaces alongside Engineer teammates 
-* Helped improve Database structure for better scalability and  performance in MySQL and PostgreSQL 
-* Designed and implemented forward-thinking systems to meet and exceed client needs by creating a recruitment platform in Vue and Nuxt.js
-
-**SENIOR FULL STACK ENGINEER | Upwork (Freelancer) | 2013 – Present**
-* Created multiple Web Apps for several diverse clients to ensure user-friendliness, scalability, and intuitive design. 
-* Completed several projects, achieving a perfect 5-star rating due to excellent service and needs fulfillment. 
-* Delivered projects with a 100% success rate by identifying client needs to develop tailored solutions.
-
-**SENIOR LEAD DEVELOPER | Poshmark | 2019 – 2020**
-* Collaborated inside the team as a Lead Developer to design and build web pages for users to sell and buy Clothing and Accessories. 
-* Determined the exact technology stack needed to ensure proper functionality while optimizing security tools in React.js and Node.js 
-* Created Rest APIs and documented instructions with use cases that users can use to integrate with their businesses seamlessly.
-
-**SENIOR SOFTWARE ENGINEER | Toptal | 2016 – 2018**
-* Acted as a Backend Developer by writing Endpoints in Node.js to optimize frontend development performance and efficiency. 
-* Debugged the backend of several internal company projects, including core logic, data, APIs, and integrations for better scalability using modern coding practices 
-* Analyzed and identified user needs to improve the user experience through intuitive features and user-friendliness.
-
-**FULL STACK WEB DEVELOPER | Depop | 2014 – 2016**
-* Entrusted with completing web development tasks by creating several layouts using several front-end technologies. 
-* Leveraged fluency in chartJS, highchartJS,  Angular, and React to optimize insight generation and provide real-time cryptocurrency price charts and trading volume. 
-* Ensured user-friendliness by creating and implementing readable graphs with excellent customizability and accuracy.
-
-
-**INTERESTS**
-Web Development, Machine Learning, ChatGPT, Biotechnology, Blockchain, OpenAI, Consciousness, Meditation, Human Performance
-
-If you wanna know more about me, please visit my profiles or email me. Thanks.
-
-**Upwork Profile Link**: https://www.upwork.com/freelancers/abbaswaseem
-
-**LinkedIn**: https://www.linkedin.com/in/waximabbax/
-
-**Email**: waximabbax@gmail.com
-
+- **X:** [@thegitai](https://x.com/thegitai)
+- **LinkedIn:** [linkedin.com/in/waximabbax](https://www.linkedin.com/in/waximabbax/)
+- **Email:** waseemabbas@thegit.ai
